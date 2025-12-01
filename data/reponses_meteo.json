@@ -1,0 +1,25 @@
+{
+    "accueil": [
+        "Bonjour ! Je suis votre assistant météo personnel.",
+        "Salut ! Prêt à vous informer sur la météo.",
+        "Hello ! Dites-moi une ville et je vous donne sa météo instantanément."
+    ],
+    "incompris": [
+        "Je n'ai pas compris. Pouvez-vous répéter ?",
+        "Désolé, je n'ai pas saisi. De quelle région voulez-vous la météo ?",
+        "Pouvez-vous reformuler votre demande ?",
+        "Je n'ai pas bien entendu. Pourriez-vous répéter ?"
+    ],
+    "non_trouve": [
+        "Je ne trouve pas cette région dans ma base de données.",
+        "Désolé, je n'ai pas d'information météo pour cette ville.",
+        "Cette région n'est pas dans mon dataset actuel.",
+        "Je n'ai pas de données pour cette localité."
+    ],
+    "erreur": [
+        "Désolé, une erreur s'est produite.",
+        "Je rencontre un problème technique.",
+        "Veuillez réessayer dans quelques instants.",
+        "Problème d'accès aux données météo."
+    ]
+}

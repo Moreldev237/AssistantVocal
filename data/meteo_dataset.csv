@@ -1,0 +1,9 @@
+region,temperature,description,humidite,vent
+Paris,15,"ciel dégagé",65,12
+Lyon,18,"partiellement nuageux",70,10
+Marseille,22,"ensoleillé",60,15
+Bordeaux,17,"pluvieux",80,20
+Lille,13,"nuageux",75,18
+Toulouse,20,"ensoleillé",55,12
+Nice,21,"ciel dégagé",58,14
+Strasbourg,16,"brumeux",85,8
